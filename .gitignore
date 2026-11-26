@@ -1,0 +1,33 @@
+# 编译、链接生成的中间文件与二进制产物
+*.o
+*.obj
+*.d
+*.ilk
+*.pdb
+*.exe
+*.dll
+*.so
+*.a
+*.lib
+
+# 运行输出与临时分段
+*.sorted.txt
+sorted.txt
+
+# IDE 工程文件与生成目录
+.sln
+.vcxproj
+build/
+Debug/
+Release/
+.vs/
+.vscode/
+
+# 报告生成脚本（本地工具，非提交内容）
+gen_reports.py
+
+# 示例数据集（任务书要求：数据集不上传，本地解压即可）
+exp/exp1/data/
+exp/exp2/data/
+exp/exp3/data/
+exp/exp4/data/
